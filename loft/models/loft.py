@@ -28,7 +28,7 @@ class Loft(nn.Module):
         canonical_fov_deg: float = 60.0,
         alpha_start: float = 0.5,
         alpha_end: float = 0.8,
-        use_middle_frame_as_reference: bool = False,
+        use_middle_frame_as_reference: bool = True,
         patch_embed_depth: int = 24,
         camera_prior_hold: bool = True,
         adaptive_window: bool = False,

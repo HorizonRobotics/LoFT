@@ -6,7 +6,7 @@
 <a href="https://horizonrobotics.github.io/robot_lab/loft/loft.pdf"><img src="https://img.shields.io/badge/Paper-PDF-b31b1b" alt="Paper (PDF)"></a>
 <a href="https://arxiv.org/abs/2612.12494"><img src="https://img.shields.io/badge/arXiv-2612.12494-b31b1b" alt="arXiv: 2612.12494"></a>
 <a href="https://horizonrobotics.github.io/robot_lab/loft/"><img src="https://img.shields.io/badge/Project_Page-LoFT-007ec6" alt="Project page"></a>
-<a href="https://huggingface.co/Svithjod/LoFT"><img src="https://img.shields.io/badge/Hugging_Face-Model-ffcc4d" alt="Hugging Face model"></a>
+<a href="https://huggingface.co/HorizonRobotics/LoFT"><img src="https://img.shields.io/badge/Hugging_Face-Model-ffcc4d" alt="Hugging Face model"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-80b918" alt="License: Apache 2.0"></a>
 
 <p>
@@ -65,10 +65,10 @@ Inference supports CUDA and CPU. The default configuration uses CUDA with BF16 a
 
 ## Checkpoint
 
-Download the pretrained weights from [Hugging Face](https://huggingface.co/Svithjod/LoFT). With the Hugging Face CLI installed, run from the repository root:
+Download the pretrained weights from [Hugging Face](https://huggingface.co/HorizonRobotics/LoFT). With the Hugging Face CLI installed, run from the repository root:
 
 ```bash
-hf download Svithjod/LoFT checkpoint.pt --local-dir .
+hf download HorizonRobotics/LoFT checkpoint.pt --local-dir .
 ```
 
 This places the weights at `checkpoint.pt`. Use `--checkpoint /path/to/checkpoint.pt` for a different location. The loader expects a PyTorch state dictionary matching the released model.

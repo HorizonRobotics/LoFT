@@ -1,0 +1,10 @@
+img_size: 512
+device: cuda
+
+amp:
+  enabled: true
+  dtype: bfloat16
+
+model:
+  adaptive_window: true
+  use_middle_frame_as_reference: true
